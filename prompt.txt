@@ -1,0 +1,22 @@
+Create an Al agency website that sell Al services to multiple businesses like building Al websites for them, creating Al agents, Al chatbots, etc. The website should be Apple-like, minimal, clean, modern. make it flexible so i can later add spline 3d element in hero section
+ 
+
+----
+[spline-3d-skill.zip](file;file:///d%3A/roboclub_website/spline-3d-skill.zip)  install this skill
+
+
+--
+i want to add spline 3d element what should I choose from above options go through the spline skill file and share the answer
+
+--
+
+
+https://prod.spline.design/TRKwcB
+
+eXsbeB-DD6/scene.splinecode
+
+add the element in the hero section
+
+https://prod.spline.design/Szd0ltP0E3nZhe83/scene.splinecode  robot link
+
+https://prod.spline.design/x5u8XaxbBCnQnmUb/scene.splinecode drone

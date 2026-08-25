@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RoboClub | Wired for innovation. Built for the future.</title>
+    <meta name="description" content="Welcome to RoboClub, the premier college robotics club. Wired for innovation. Built for the future. Explore our projects, achievements, and events.">
+    <meta property="og:title" content="RoboClub | Wired for innovation. Built for the future.">
+    <meta property="og:description" content="Explore RoboClub projects, events, achievements, and student innovation.">
+    <meta property="og:image" content="15th aug.jpg">
+    <meta property="og:type" content="website">
+    <meta name="theme-color" content="#0b0b12">
+    <link rel="icon" href="logo.jpeg" type="image/jpeg">
+    <!-- Google Fonts: Outfit for Headings, Inter for Body text -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <!-- Early DNS + TCP warmup for all CDNs used -->
+    <link rel="preconnect" href="https://unpkg.com" crossorigin>
+    <link rel="preconnect" href="https://prod.spline.design" crossorigin>
+    <link rel="dns-prefetch" href="https://unpkg.com">
+    <link rel="dns-prefetch" href="https://prod.spline.design">
+    <!-- Import map: resolve @splinetool/runtime to unpkg (pre-built, no compilation delay) -->
+    <script type="importmap">
+    {
+      "imports": {
+        "@splinetool/runtime": "https://unpkg.com/@splinetool/runtime@1.9.28/build/runtime.js"
+      }
+    }
+    </script>
+</head>
+<body>
+    <!-- Navbar -->
+    <header class="navbar" id="main-navbar">
+        <div class="navbar-container">
+            <a href="#home" class="logo" id="nav-logo">
+                <img src="logo.jpeg" alt="RoboClub Logo" class="logo-img" style="height: 36px; width: auto; border-radius: 6px; object-fit: cover;">
+                <span class="logo-text">RoboClub</span>
+            </a>
+
+            <!-- Desktop Menu -->
+            <nav class="nav-menu" id="nav-menu-desktop">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#events" class="nav-link">Events</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#achievements" class="nav-link">Achievements</a>
+                <a href="#gallery" class="nav-link">Gallery</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+
+            <!-- Mobile Menu Toggle Button -->
+            <button class="menu-toggle" id="menu-toggle-btn" aria-label="Toggle Menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+
+        <!-- Mobile Menu Overlay -->
+        <div class="mobile-menu-overlay" id="mobile-menu-overlay">
+            <nav class="mobile-nav-links">
+                <a href="#home" class="mobile-nav-link">Home</a>
+                <a href="#events" class="mobile-nav-link">Events</a>
+                <a href="#projects" class="mobile-nav-link">Projects</a>
+                <a href="#achievements" class="mobile-nav-link">Achievements</a>
+                <a href="#gallery" class="mobile-nav-link">Gallery</a>
+                <a href="#about" class="mobile-nav-link">About</a>
+                <a href="#contact" class="mobile-nav-link">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section (Dark Section) -->
+    <section id="home" class="hero-section dark-section">
+        <!-- 3D Bot Stage Overlay -->
+        <div id="hero-3d-stage" class="stage-container" data-stage-type="bot">
+            <div class="stage-loader" id="hero-stage-loader">
+                <div class="stage-loader-shimmer"></div>
+            </div>
+            <canvas id="hero-canvas3d"></canvas>
+        </div>
+        
+        <div class="container hero-content-wrapper">
+            <div class="hero-text-content">
+                <span class="hero-eyebrow">College Robotics Club</span>
+                <h1 class="hero-headline">RoboClub</h1>
+                <p class="hero-tagline">Wired for innovation. <br class="mobile-br">Built for the future.</p>
+                <div class="hero-actions">
+                    <a href="#projects" class="btn btn-primary liquid-glass-btn">Explore Projects</a>
+                    <a href="#about" class="btn btn-secondary liquid-glass-secondary">Learn More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Events Section (Light Section) -->
+    <section id="events" class="events-section dark-section">
+        <!-- 3D Events Stage Background -->
+        <div id="events-3d-stage" class="stage-container events-stage" data-stage-type="events">
+            <div class="stage-loader" id="events-stage-loader">
+                <div class="stage-loader-shimmer"></div>
+            </div>
+            <canvas id="events-canvas3d"></canvas>
+        </div>
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-eyebrow">RoboClub Calendar</span>
+                <h2 class="section-title text-white">Club Events</h2>
+                <div class="section-divider"></div>
+            </div>
+
+            <!-- Upcoming Events Sub-section -->
+            <div class="events-subsection">
+                <h3 class="subsection-title">Upcoming Events</h3>
+                <div class="events-grid">
+                    <div class="event-card">
+                        <div class="event-card-header">
+                            <span class="event-date">Sep XX, 2026</span>
+                            <h4 class="event-card-title">Stay Tuned</h4>
+                        </div>
+                        <p class="event-card-desc">will be declared soon</p>
+                    </div>
+                    <div class="event-card">
+                        <div class="event-card-header">
+                            <span class="event-date">Sep XX, 2026</span>
+                            <h4 class="event-card-title">Stay Tuned</h4>
+                        </div>
+                        <p class="event-card-desc">Will be declared soon</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Past Events Sub-section -->
+            <div class="events-subsection">
+                <h3 class="subsection-title">Past Events</h3>
+                <div class="events-grid">
+                    <!-- Past Event Card 1 -->
+                    <div class="event-card">
+                        <div class="event-card-header">
+                            <span class="event-date">Oct 4, 2024</span>
+                            <h4 class="event-card-title">ROBO-ROVER</h4>
+                        </div>
+                        <p class="event-card-desc">Hands-on experience</p>
+                    </div>
+                    <!-- Past Event Card 2 -->
+                    <div class="event-card">
+                        <div class="event-card-header">
+                            <span class="event-date">Nov 02, 2023</span>
+                            <h4 class="event-card-title">Robo-Vision</h4>
+                        </div>
+                        <p class="event-card-desc">Future of Robotics</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section (Dark Section) -->
+    <section id="projects" class="projects-section dark-section">
+        <!-- 3D Robot Stage Overlay -->
+        <div id="projects-3d-stage" class="stage-container" data-stage-type="robot">
+            <div class="stage-loader" id="projects-stage-loader">
+                <div class="stage-loader-shimmer"></div>
+            </div>
+            <canvas id="projects-canvas3d"></canvas>
+        </div>
+
+        <div class="container projects-content-wrapper">
+            <div class="section-header">
+                <span class="section-eyebrow">Engineering Masterpieces</span>
+                <h2 class="section-title text-white">Featured Projects</h2>
+                <div class="section-divider bg-blue"></div>
+            </div>
+
+            <div class="projects-grid">
+                <!-- Project Card 1 -->
+                <div class="project-card">
+                    <div class="project-info">
+                        <span class="project-tag">Robotics & ROS2</span>
+                        <h3 class="project-card-title">Autonomous AI Bot</h3>
+                        <p class="project-card-desc">An interactive bipedal bot platform equipped with ROS2, spatial vision depth sensors, and adaptive motor control for real-time indoor navigation.</p>
+                    </div>
+                </div>
+                <!-- Project Card 2 -->
+                <div class="project-card">
+                    <div class="project-info">
+                        <span class="project-tag">Embedded Control</span>
+                        <h3 class="project-card-title">Line Follower Robot</h3>
+                        <p class="project-card-desc">A high-speed micromouse style vehicle optimized with PID algorithms, infrared sensor arrays, and custom PCB boards to navigate complex mazes.</p>
+                    </div>
+                </div>
+                <!-- Project Card 3 -->
+                <div class="project-card">
+                    <div class="project-info">
+                        <span class="project-tag">Computer Vision</span>
+                        <h3 class="project-card-title">Robotic Arm Manipulator</h3>
+                        <p class="project-card-desc">A 6-DOF robotic arm utilizing inverse kinematics and OpenCV object tracking to sort objects based on size, color, and orientation in real-time.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements Section (Light Section) -->
+    <section id="achievements" class="achievements-section dark-section">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-eyebrow">Wall of Fame</span>
+                <h2 class="section-title text-white">Our Achievements</h2>
+                <div class="section-divider"></div>
+            </div>
+
+            <div class="achievements-grid">
+                <!-- Achievement Photo 1 -->
+                <div class="achievement-photo-card">
+                    <img src="WhatsApp Image 2026-07-15 at 14.51.18.jpeg" alt="RoboClub achievement moment" loading="lazy" decoding="async">
+                    <div class="achievement-photo-overlay">
+                        <span class="achievement-photo-label">Achievement</span>
+                    </div>
+                </div>
+                <!-- Achievement Photo 2 -->
+                <div class="achievement-photo-card">
+                    <img src="WhatsApp Image 2026-07-15 at 15.00.05.jpeg" alt="RoboClub award ceremony" loading="lazy" decoding="async">
+                    <div class="achievement-photo-overlay">
+                        <span class="achievement-photo-label">Award</span>
+                    </div>
+                </div>
+                <!-- Achievement Photo 3 — Independence -->
+                <div class="achievement-photo-card">
+                    <img src="independence.jpeg" alt="RoboClub Independence Day event" loading="lazy" decoding="async">
+                    <div class="achievement-photo-overlay">
+                        <span class="achievement-photo-label">Independence Day</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section (Dark Section) -->
+    <section id="gallery" class="gallery-section dark-section">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-eyebrow">Moments in Action</span>
+                <h2 class="section-title text-white">Visual Gallery</h2>
+                <div class="section-divider bg-blue"></div>
+            </div>
+
+            <div class="gallery-grid">
+                <!-- Gallery Item 1 — 15th August Celebration -->
+                <div class="gallery-item">
+                    <img src="15th aug.jpg" alt="RoboClub Independence Day celebration" loading="lazy" decoding="async">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <span class="gallery-tag">Celebration</span>
+                            <h4 class="gallery-title">Independence Day – 15th August</h4>
+                        </div>
+                    </div>
+                </div>
+                <!-- Gallery Item 2 — CWIT -->
+                <div class="gallery-item">
+                    <img src="cwit.jpg" alt="RoboClub at CWIT event" loading="lazy" decoding="async">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <span class="gallery-tag">Event</span>
+                            <h4 class="gallery-title">CWIT Tech Showcase</h4>
+                        </div>
+                    </div>
+                </div>
+                <!-- Gallery Item 3 — Gallery Image -->
+                <div class="gallery-item">
+                    <img src="gallery i,g.jpg" alt="RoboClub members in action" loading="lazy" decoding="async">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <span class="gallery-tag">Club Life</span>
+                            <h4 class="gallery-title">Team in Action</h4>
+                        </div>
+                    </div>
+                </div>
+                <!-- Gallery Item 4 — Gallery Image 2 -->
+                <div class="gallery-item">
+                    <img src="gallery img 2.jpg" alt="RoboClub project build session" loading="lazy" decoding="async">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <span class="gallery-tag">Build</span>
+                            <h4 class="gallery-title">Project Build Session</h4>
+                        </div>
+                    </div>
+                </div>
+                <!-- Gallery Item 5 — Seniors -->
+                <div class="gallery-item">
+                    <img src="seniors.jpg" alt="RoboClub senior members" loading="lazy" decoding="async">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <span class="gallery-tag">Team</span>
+                            <h4 class="gallery-title">Our Senior Members</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section (Light Section) -->
+    <section id="about" class="about-section dark-section">
+        <div class="container">
+            <div class="about-layout">
+                <div class="about-left">
+                    <span class="section-eyebrow">Who We Are</span>
+                    <h2 class="section-title text-white">About RoboClub</h2>
+                    <div class="section-divider align-left"></div>
+                    <p class="about-lead">
+                        Founded with a passion for hardware, code, and control engineering, RoboClub serves as an innovation incubator for student roboticists, programmers, and designers.
+                    </p>
+                    <p class="about-text">
+                        We push the boundaries of autonomous systems, embedded electronics, and mechanical design. By providing access to state-of-the-art labs, high-quality components, and peer mentorship, we empower students to turn theoretical math and physics into tangible, moving machinery. 
+                    </p>
+                </div>
+                <div class="about-right">
+                    <div class="mission-card">
+                        <h3 class="mission-title">Our Mission</h3>
+                        <p class="mission-text">
+                            To cultivate a community of hands-on engineers who build scalable technology to solve complex real-world challenges through automation, intelligence, and collective curiosity.
+                        </p>
+                        <div class="mission-stats">
+                            <div class="stat-item">
+                                <span class="stat-num">50+</span>
+                                <span class="stat-label">Active Members</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-num">12+</span>
+                                <span class="stat-label">Major Projects</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-num">8</span>
+                                <span class="stat-label">National Wins</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section (Dark Section) -->
+    <section id="contact" class="contact-section dark-section">
+        <div class="container">
+            <div class="contact-layout">
+                <!-- Contact Info Column -->
+                <div class="contact-info-col">
+                    <span class="section-eyebrow">Get In Touch</span>
+                    <h2 class="section-title text-white">Join the Innovation</h2>
+                    <div class="section-divider bg-blue align-left"></div>
+                    <p class="contact-desc">
+                        Whether you are a student looking to build cool robots, a company wishing to sponsor our next competition, or just a curious visitor, drop us a line!
+                    </p>
+                    <div class="contact-methods">
+                        <div class="contact-method-item">
+                            <svg class="contact-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                                <polyline points="22,6 12,13 2,6"></polyline>
+                            </svg>
+                            <span class="contact-detail">roboclub@example.com</span>
+                        </div>
+                        <div class="contact-method-item">
+                            <svg class="contact-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                <circle cx="12" cy="10" r="3"></circle>
+                            </svg>
+                            <span class="contact-detail">19, Late Prin. V.K. Joag Path, Wadia College Campus, Pune, Maharashtra 411001</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form Column -->
+                <div class="contact-form-col">
+                    <form id="club-contact-form" class="contact-form" novalidate>
+                        <div class="form-group">
+                            <label for="form-name" class="form-label">Name</label>
+                            <input type="text" id="form-name" class="form-input" placeholder="Your Name" required>
+                            <span class="error-msg" id="name-error">Name is required</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="form-email" class="form-label">Email</label>
+                            <input type="email" id="form-email" class="form-input" placeholder="you@domain.com" required>
+                            <span class="error-msg" id="email-error">Please enter a valid email address</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="form-message" class="form-label">Message</label>
+                            <textarea id="form-message" class="form-input form-textarea" placeholder="Describe your project, question, or proposal..." required></textarea>
+                            <span class="error-msg" id="message-error">Message cannot be empty</span>
+                        </div>
+                        
+                        <!-- Alert Banner for Feedback -->
+                        <div class="form-alert hidden" id="form-status-alert"></div>
+
+                        <button type="submit" class="btn btn-primary liquid-glass-btn btn-submit" id="btn-submit-form">
+                            <span>Send Message</span>
+                            <svg class="btn-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <line x1="22" y1="2" x2="11" y2="13"></line>
+                                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                            </svg>
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Footer -->
+            <footer class="footer">
+                <div class="footer-divider"></div>
+                <div class="footer-bottom">
+                    <div class="footer-brand">
+                        <div class="logo">
+                            <img src="logo.jpeg" alt="RoboClub Logo" class="logo-img" style="height: 32px; width: auto; border-radius: 4px; object-fit: cover;">
+                            <span class="logo-text">RoboClub</span>
+                        </div>
+                        <p class="footer-text">Designing autonomous systems and empowering future engineers.</p>
+                    </div>
+                    <div class="footer-links">
+                        <a href="mailto:roboclub@example.com" class="footer-link"><i class="fa-solid fa-at" style="color: rgb(255, 255, 255);"></i> Email</a>
+                        <a href="https://www.instagram.com/meswcoe_roboclub?igsh=ZG1pc3Q0dHBlaDZ5" target="_blank" rel="noopener noreferrer" class="footer-link"><i class="fa-brands fa-instagram" style="color: rgb(255, 255, 255);"></i> Instagram</a>
+                    </div>
+                    <p class="footer-copy">&copy; 2026 RoboClub. Built for the future.</p>
+                </div>
+            </footer>
+        </div>
+    </section>
+
+    <!-- JavaScript File -->
+    <script type="module" src="app.js?v=9"></script>
+</body>
+</html>
