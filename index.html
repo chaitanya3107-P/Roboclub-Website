@@ -3,33 +3,20 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>RoboClub | Wired for innovation. Built for the future.</title>
-    <meta name="description" content="Welcome to RoboClub, the premier college robotics club. Wired for innovation. Built for the future. Explore our projects, achievements, and events.">
-    <meta property="og:title" content="RoboClub | Wired for innovation. Built for the future.">
-    <meta property="og:description" content="Explore RoboClub projects, events, achievements, and student innovation.">
+    <title>RoboClub</title>
+    <meta name="description" content="Welcome to RoboClub, the premier college robotics club. Explore our projects, learning resources, senior team, and achievements.">
+    <meta property="og:title" content="RoboClub">
+    <meta property="og:description" content="Explore RoboClub projects, learning hub, team, events, and student engineering innovations.">
     <meta property="og:image" content="15th aug.jpg">
     <meta property="og:type" content="website">
-    <meta name="theme-color" content="#0b0b12">
+    <meta name="theme-color" content="#06060e">
     <link rel="icon" href="logo.jpeg" type="image/jpeg">
     <!-- Google Fonts: Outfit for Headings, Inter for Body text -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&family=Fira+Code:wght@400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="style.css">
-    <!-- Early DNS + TCP warmup for all CDNs used -->
-    <link rel="preconnect" href="https://unpkg.com" crossorigin>
-    <link rel="preconnect" href="https://prod.spline.design" crossorigin>
-    <link rel="dns-prefetch" href="https://unpkg.com">
-    <link rel="dns-prefetch" href="https://prod.spline.design">
-    <!-- Import map: resolve @splinetool/runtime to unpkg (pre-built, no compilation delay) -->
-    <script type="importmap">
-    {
-      "imports": {
-        "@splinetool/runtime": "https://unpkg.com/@splinetool/runtime@1.9.28/build/runtime.js"
-      }
-    }
-    </script>
 </head>
 <body>
     <!-- Navbar -->
@@ -45,6 +32,8 @@
                 <a href="#home" class="nav-link active">Home</a>
                 <a href="#events" class="nav-link">Events</a>
                 <a href="#projects" class="nav-link">Projects</a>
+                <a href="#learning" class="nav-link">Learning</a>
+                <a href="#team" class="nav-link">Team</a>
                 <a href="#achievements" class="nav-link">Achievements</a>
                 <a href="#gallery" class="nav-link">Gallery</a>
                 <a href="#about" class="nav-link">About</a>
@@ -65,6 +54,8 @@
                 <a href="#home" class="mobile-nav-link">Home</a>
                 <a href="#events" class="mobile-nav-link">Events</a>
                 <a href="#projects" class="mobile-nav-link">Projects</a>
+                <a href="#learning" class="mobile-nav-link">Learning</a>
+                <a href="#team" class="mobile-nav-link">Team</a>
                 <a href="#achievements" class="mobile-nav-link">Achievements</a>
                 <a href="#gallery" class="mobile-nav-link">Gallery</a>
                 <a href="#about" class="mobile-nav-link">About</a>
@@ -73,38 +64,36 @@
         </div>
     </header>
 
-    <!-- Hero Section (Dark Section) -->
+    <!-- Hero Section (Cybernetic Dark Glow with Standalone Robot Model) -->
     <section id="home" class="hero-section dark-section">
-        <!-- 3D Bot Stage Overlay -->
-        <div id="hero-3d-stage" class="stage-container" data-stage-type="bot">
-            <div class="stage-loader" id="hero-stage-loader">
-                <div class="stage-loader-shimmer"></div>
-            </div>
-            <canvas id="hero-canvas3d"></canvas>
+        <div class="hero-bg-rings">
+            <div class="glow-orb orb-purple"></div>
+            <div class="glow-orb orb-cyan"></div>
+            <div class="ring-circle ring-1"></div>
+            <div class="ring-circle ring-2"></div>
         </div>
         
         <div class="container hero-content-wrapper">
             <div class="hero-text-content">
-                <span class="hero-eyebrow">College Robotics Club</span>
                 <h1 class="hero-headline">RoboClub</h1>
                 <p class="hero-tagline">Wired for innovation. <br class="mobile-br">Built for the future.</p>
                 <div class="hero-actions">
                     <a href="#projects" class="btn btn-primary liquid-glass-btn">Explore Projects</a>
-                    <a href="#about" class="btn btn-secondary liquid-glass-secondary">Learn More</a>
+                    <a href="#learning" class="btn btn-secondary liquid-glass-secondary">Learn Robotics</a>
                 </div>
+            </div>
+
+            <!-- Hero Standalone 3D Model Showcase (No Box/Border) -->
+            <div class="hero-model-container">
+                <div class="model-aura-glow"></div>
+                <div class="model-ground-shadow"></div>
+                <img src="assets/images/hero_robot_cutout.jpg" alt="RoboClub AI Mascot Robot Model" class="hero-standalone-model">
             </div>
         </div>
     </section>
 
-    <!-- Events Section (Light Section) -->
+    <!-- Events Section -->
     <section id="events" class="events-section dark-section">
-        <!-- 3D Events Stage Background -->
-        <div id="events-3d-stage" class="stage-container events-stage" data-stage-type="events">
-            <div class="stage-loader" id="events-stage-loader">
-                <div class="stage-loader-shimmer"></div>
-            </div>
-            <canvas id="events-canvas3d"></canvas>
-        </div>
         <div class="container">
             <div class="section-header text-center">
                 <span class="section-eyebrow">RoboClub Calendar</span>
@@ -121,7 +110,7 @@
                             <span class="event-date">Sep XX, 2026</span>
                             <h4 class="event-card-title">Stay Tuned</h4>
                         </div>
-                        <p class="event-card-desc">will be declared soon</p>
+                        <p class="event-card-desc">Will be declared soon</p>
                     </div>
                     <div class="event-card">
                         <div class="event-card-header">
@@ -137,74 +126,381 @@
             <div class="events-subsection">
                 <h3 class="subsection-title">Past Events</h3>
                 <div class="events-grid">
-                    <!-- Past Event Card 1 -->
                     <div class="event-card">
                         <div class="event-card-header">
                             <span class="event-date">Oct 4, 2024</span>
                             <h4 class="event-card-title">ROBO-ROVER</h4>
                         </div>
-                        <p class="event-card-desc">Hands-on experience</p>
+                        <p class="event-card-desc">Hands-on autonomous rover building workshop and terrain obstacle challenge.</p>
                     </div>
-                    <!-- Past Event Card 2 -->
                     <div class="event-card">
                         <div class="event-card-header">
                             <span class="event-date">Nov 02, 2023</span>
                             <h4 class="event-card-title">Robo-Vision</h4>
                         </div>
-                        <p class="event-card-desc">Future of Robotics</p>
+                        <p class="event-card-desc">Exploring the future of robotics, computer vision, and ROS2 depth perception.</p>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Projects Section (Dark Section) -->
+    <!-- Featured Projects Section -->
     <section id="projects" class="projects-section dark-section">
-        <!-- 3D Robot Stage Overlay -->
-        <div id="projects-3d-stage" class="stage-container" data-stage-type="robot">
-            <div class="stage-loader" id="projects-stage-loader">
-                <div class="stage-loader-shimmer"></div>
-            </div>
-            <canvas id="projects-canvas3d"></canvas>
-        </div>
-
         <div class="container projects-content-wrapper">
-            <div class="section-header">
+            <div class="section-header text-center">
                 <span class="section-eyebrow">Engineering Masterpieces</span>
                 <h2 class="section-title text-white">Featured Projects</h2>
                 <div class="section-divider bg-blue"></div>
             </div>
 
             <div class="projects-grid">
-                <!-- Project Card 1 -->
+                <!-- Project 1: Robo Soccer -->
                 <div class="project-card">
                     <div class="project-info">
-                        <span class="project-tag">Robotics & ROS2</span>
-                        <h3 class="project-card-title">Autonomous AI Bot</h3>
-                        <p class="project-card-desc">An interactive bipedal bot platform equipped with ROS2, spatial vision depth sensors, and adaptive motor control for real-time indoor navigation.</p>
+                        <span class="project-tag"><i class="fa-solid fa-gamepad"></i> Autonomous Combat</span>
+                        <h3 class="project-card-title">Robo Soccer</h3>
+                        <p class="project-card-desc">High-speed omni-directional tactical mobile robots engineered for real-time wireless control, dynamic maneuverability, and high-impact ball scoring in competitive arenas.</p>
                     </div>
                 </div>
-                <!-- Project Card 2 -->
+                <!-- Project 2: Robo Sumo -->
                 <div class="project-card">
                     <div class="project-info">
-                        <span class="project-tag">Embedded Control</span>
+                        <span class="project-tag"><i class="fa-solid fa-bolt"></i> Embedded Power</span>
+                        <h3 class="project-card-title">Robo Sumo</h3>
+                        <p class="project-card-desc">Heavy-duty autonomous combat bots powered by high-torque DC motors, IR line sensing, and aggressive push-off strategy algorithms designed to outmaneuver opponents.</p>
+                    </div>
+                </div>
+                <!-- Project 3: Line Follower -->
+                <div class="project-card">
+                    <div class="project-info">
+                        <span class="project-tag"><i class="fa-solid fa-wave-square"></i> PID Control</span>
                         <h3 class="project-card-title">Line Follower Robot</h3>
-                        <p class="project-card-desc">A high-speed micromouse style vehicle optimized with PID algorithms, infrared sensor arrays, and custom PCB boards to navigate complex mazes.</p>
+                        <p class="project-card-desc">A high-speed micromouse style vehicle optimized with PID algorithms, infrared sensor arrays, and custom PCB boards to navigate complex track lines with extreme precision.</p>
                     </div>
                 </div>
-                <!-- Project Card 3 -->
+                <!-- Project 4: Maze Solver -->
                 <div class="project-card">
                     <div class="project-info">
-                        <span class="project-tag">Computer Vision</span>
-                        <h3 class="project-card-title">Robotic Arm Manipulator</h3>
-                        <p class="project-card-desc">A 6-DOF robotic arm utilizing inverse kinematics and OpenCV object tracking to sort objects based on size, color, and orientation in real-time.</p>
+                        <span class="project-tag"><i class="fa-solid fa-diagram-project"></i> Autonomous Navigation</span>
+                        <h3 class="project-card-title">Maze Solver Robot</h3>
+                        <p class="project-card-desc">An intelligent maze explorer using wall-following and Floodfill algorithms with ultrasonic/IR distance sensors to map unknown labyrinths and run the shortest path.</p>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Achievements Section (Light Section) -->
+    <!-- Learning Base Section -->
+    <section id="learning" class="learning-section dark-section">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-eyebrow">KNOWLEDGE BASE</span>
+                <h2 class="section-title text-white">Robotics & Tech Learning</h2>
+                <div class="section-divider bg-blue"></div>
+            </div>
+
+            <div class="learning-grid">
+                <!-- Concept 1: PID Controller -->
+                <div class="learning-card">
+                    <div class="learning-card-header">
+                        <div class="learning-icon-box"><i class="fa-solid fa-sliders"></i></div>
+                        <span class="learning-cat">Control Theory</span>
+                    </div>
+                    <h3 class="learning-title">What is a PID Controller?</h3>
+                    <p class="learning-text">
+                        A <strong>PID Controller</strong> (Proportional-Integral-Derivative) is a continuous feedback control loop mechanism widely used in autonomous robotics, drones, and industrial automation.
+                    </p>
+                    <div class="learning-code-box">
+                        <code>u(t) = K<sub>p</sub>·e(t) + K<sub>i</sub>·∫e(t)dt + K<sub>d</sub>·(de/dt)</code>
+                    </div>
+                    <ul class="learning-bullets">
+                        <li><strong>Proportional (P):</strong> Corrects error proportional to current deviation.</li>
+                        <li><strong>Integral (I):</strong> Accumulates past errors to eliminate steady-state offset.</li>
+                        <li><strong>Derivative (D):</strong> Predicts future error trend to prevent overshoot.</li>
+                    </ul>
+                    <div class="learning-footer-tag">Application: Line Follower & Self-Balancing Bots</div>
+                </div>
+
+                <!-- Concept 2: MCU vs Microprocessor -->
+                <div class="learning-card">
+                    <div class="learning-card-header">
+                        <div class="learning-icon-box"><i class="fa-solid fa-microchip"></i></div>
+                        <span class="learning-cat">Embedded Systems</span>
+                    </div>
+                    <h3 class="learning-title">Microcontroller vs. Microprocessor</h3>
+                    <p class="learning-text">
+                        Choosing the right brain for your robot depends on real-time processing vs high-level computation requirements:
+                    </p>
+                    <div class="learning-comparison-table">
+                        <div class="comp-row comp-head">
+                            <span>Feature</span>
+                            <span>MCU (Arduino/STM32)</span>
+                            <span>MPU (Raspberry Pi)</span>
+                        </div>
+                        <div class="comp-row">
+                            <span>Core Focus</span>
+                            <span>Real-Time Hardware I/O</span>
+                            <span>High Computing / OS</span>
+                        </div>
+                        <div class="comp-row">
+                            <span>Latency</span>
+                            <span>Deterministic (Microseconds)</span>
+                            <span>Non-deterministic</span>
+                        </div>
+                        <div class="comp-row">
+                            <span>Use Case</span>
+                            <span>Motor PWM, Sensor Polling</span>
+                            <span>ROS2, Vision, AI</span>
+                        </div>
+                    </div>
+                    <div class="learning-footer-tag">Pro Tip: Modern bots combine both in a hybrid architecture.</div>
+                </div>
+
+                <!-- Concept 3: Sensor Fusion & IMU -->
+                <div class="learning-card">
+                    <div class="learning-card-header">
+                        <div class="learning-icon-box"><i class="fa-solid fa-compass"></i></div>
+                        <span class="learning-cat">State Estimation</span>
+                    </div>
+                    <h3 class="learning-title">Sensor Fusion & IMU Sensing</h3>
+                    <p class="learning-text">
+                        Robots determine their spatial orientation using 6-DOF / 9-DOF Inertial Measurement Units (IMU) combining Accelerometers, Gyroscopes, and Magnetometers.
+                    </p>
+                    <ul class="learning-bullets">
+                        <li><strong>Gyroscope:</strong> Measures angular velocity (fast, suffers from drift over time).</li>
+                        <li><strong>Accelerometer:</strong> Measures linear gravity vector (noisy, stable long-term).</li>
+                        <li><strong>Kalman / Complementary Filter:</strong> Fuses both signals for smooth orientation.</li>
+                    </ul>
+                    <div class="learning-footer-tag">Essential for Quadcopters & Bipedal Balancing</div>
+                </div>
+
+                <!-- Concept 4: Inverse Kinematics -->
+                <div class="learning-card">
+                    <div class="learning-card-header">
+                        <div class="learning-icon-box"><i class="fa-solid fa-robot"></i></div>
+                        <span class="learning-cat">Robotic Arms</span>
+                    </div>
+                    <h3 class="learning-title">Inverse Kinematics (IK)</h3>
+                    <p class="learning-text">
+                        While <strong>Forward Kinematics</strong> calculates end-effector position from joint angles, <strong>Inverse Kinematics</strong> computes the exact motor angles required to reach a specific 3D target coordinate $(X, Y, Z)$.
+                    </p>
+                    <div class="learning-code-box">
+                        <code>θ<sub>1</sub>, θ<sub>2</sub>, θ<sub>3</sub> = f<sup>-1</sup>(X, Y, Z, Roll, Pitch, Yaw)</code>
+                    </div>
+                    <div class="learning-footer-tag">Powering 6-DOF Manipulator Arms & Pick-and-Place</div>
+                </div>
+
+                <!-- Concept 5: ROS2 Architecture -->
+                <div class="learning-card">
+                    <div class="learning-card-header">
+                        <div class="learning-icon-box"><i class="fa-solid fa-network-wired"></i></div>
+                        <span class="learning-cat">Robotics Software</span>
+                    </div>
+                    <h3 class="learning-title">ROS2 (Robot Operating System 2)</h3>
+                    <p class="learning-text">
+                        ROS2 is the industry standard open-source framework for building modular robot software systems.
+                    </p>
+                    <ul class="learning-bullets">
+                        <li><strong>Nodes:</strong> Executable processes performing specific tasks (e.g. Camera Node).</li>
+                        <li><strong>Topics:</strong> Data buses using Publisher/Subscriber communication model.</li>
+                        <li><strong>Services:</strong> Request-response synchronous RPC calls.</li>
+                    </ul>
+                    <div class="learning-footer-tag">Core of Modern Autonomous Mobile Robots (AMRs)</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Meet The Team Section (Matching Reference Image 2) -->
+    <section id="team" class="team-section dark-section">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2 class="section-title team-glow-title">MEET THE TEAM</h2>
+                <div class="section-divider bg-cyan"></div>
+            </div>
+
+            <div class="team-grid">
+                <!-- 1. Vrushabkumar khade -->
+                <div class="team-card">
+                    <div class="team-img-wrapper">
+                        <img src="vrushabh dada.jpg" alt="Vrushabkumar khade" class="team-img" loading="lazy">
+                    </div>
+                    <div class="team-info">
+                        <h4 class="team-name">Vrushabkumar khade</h4>
+                        <span class="team-role">President</span>
+                    </div>
+                </div>
+                <!-- 2. Mrunal Nikam -->
+                <div class="team-card">
+                    <div class="team-img-wrapper">
+                        <img src="vice president.jpg" alt="Mrunal Nikam" class="team-img" loading="lazy">
+                    </div>
+                    <div class="team-info">
+                        <h4 class="team-name">Mrunal Nikam</h4>
+                        <span class="team-role">Vice president</span>
+                    </div>
+                </div>
+                <!-- 3. Varsha Fulsundar -->
+                <div class="team-card">
+                    <div class="team-img-wrapper">
+                        <img src="chairman.jpg" alt="Varsha Fulsundar" class="team-img" loading="lazy">
+                    </div>
+                    <div class="team-info">
+                        <h4 class="team-name">Varsha Fulsundar</h4>
+                        <span class="team-role">Chairman</span>
+                    </div>
+                </div>
+                <!-- 4. Ayush Kharwade -->
+                <div class="team-card">
+                    <div class="team-img-wrapper placeholder-wrapper">
+                        <div class="avatar-icon"><i class="fa-solid fa-user"></i></div>
+                        <span class="placeholder-name-overlay">Ayush Kharwade</span>
+                    </div>
+                    <div class="team-info">
+                        <h4 class="team-name">Ayush Kharwade</h4>
+                        <span class="team-role">Vice-Chairman</span>
+                    </div>
+                </div>
+                <!-- 5. Vedang Salunkhe -->
+                <div class="team-card">
+                    <div class="team-img-wrapper">
+                        <img src="project manager.jpg" alt="Vedang Salunkhe" class="team-img" loading="lazy">
+                    </div>
+                    <div class="team-info">
+                        <h4 class="team-name">Vedang Salunkhe</h4>
+                        <span class="team-role">Project Manager</span>
+                    </div>
+                </div>
+                <!-- 6. Aditya Varpe -->
+                <div class="team-card">
+                    <div class="team-img-wrapper">
+                        <img src="technical head.jpg" alt="Aditya Varpe" class="team-img" loading="lazy">
+                    </div>
+                    <div class="team-info">
+                        <h4 class="team-name">Aditya Varpe</h4>
+                        <span class="team-role">Technical Head</span>
+                    </div>
+                </div>
+                <!-- 7. Harsh Kakare -->
+                <div class="team-card">
+                    <div class="team-img-wrapper">
+                        <img src="tt1.jpg" alt="Harsh Kakare" class="team-img" loading="lazy">
+                    </div>
+                    <div class="team-info">
+                        <h4 class="team-name">Harsh Kakare</h4>
+                        <span class="team-role">Technical Team</span>
+                    </div>
+                </div>
+                <!-- 8. Yashraj Mane -->
+                <div class="team-card">
+                    <div class="team-img-wrapper">
+                        <img src="tt2.jpg" alt="Yashraj Mane" class="team-img" loading="lazy">
+                    </div>
+                    <div class="team-info">
+                        <h4 class="team-name">Yashraj Mane</h4>
+                        <span class="team-role">Technical Team</span>
+                    </div>
+                </div>
+                <!-- 9. Krishna Mirajkar -->
+                <div class="team-card">
+                    <div class="team-img-wrapper">
+                        <img src="social media head.jpg" alt="Krishna Mirajkar" class="team-img" loading="lazy">
+                    </div>
+                    <div class="team-info">
+                        <h4 class="team-name">Krishna Mirajkar</h4>
+                        <span class="team-role">Social Media Head</span>
+                    </div>
+                </div>
+                <!-- 10. Smriti Vadgule -->
+                <div class="team-card">
+                    <div class="team-img-wrapper">
+                        <img src="creative lead.jpg" alt="Smriti Vadgule" class="team-img" loading="lazy">
+                    </div>
+                    <div class="team-info">
+                        <h4 class="team-name">Smriti Vadgule</h4>
+                        <span class="team-role">Creative Lead</span>
+                    </div>
+                </div>
+                <!-- 11. Parth Sail -->
+                <div class="team-card">
+                    <div class="team-img-wrapper">
+                        <img src="documentation head.jpg" alt="Parth Sail" class="team-img" loading="lazy">
+                    </div>
+                    <div class="team-info">
+                        <h4 class="team-name">Parth Sail</h4>
+                        <span class="team-role">Documentation Head</span>
+                    </div>
+                </div>
+                <!-- 12. Vaijanti Ahir -->
+                <div class="team-card">
+                    <div class="team-img-wrapper">
+                        <img src="vaijanti.jpg" alt="Vaijanti Ahir" class="team-img" loading="lazy">
+                    </div>
+                    <div class="team-info">
+                        <h4 class="team-name">Vaijanti Ahir</h4>
+                        <span class="team-role">Treasurer</span>
+                    </div>
+                </div>
+                <!-- 13. Samiksha Kale -->
+                <div class="team-card">
+                    <div class="team-img-wrapper placeholder-wrapper">
+                        <div class="avatar-icon"><i class="fa-solid fa-user"></i></div>
+                        <span class="placeholder-name-overlay">Samiksha Kale</span>
+                    </div>
+                    <div class="team-info">
+                        <h4 class="team-name">Samiksha Kale</h4>
+                        <span class="team-role">Management Lead</span>
+                    </div>
+                </div>
+                <!-- 14. Yash Salunkhe -->
+                <div class="team-card">
+                    <div class="team-img-wrapper placeholder-wrapper">
+                        <div class="avatar-icon"><i class="fa-solid fa-user"></i></div>
+                        <span class="placeholder-name-overlay">Yash Salunkhe</span>
+                    </div>
+                    <div class="team-info">
+                        <h4 class="team-name">Yash Salunkhe</h4>
+                        <span class="team-role">Publicity Head</span>
+                    </div>
+                </div>
+                <!-- 15. Manasvi Sawant -->
+                <div class="team-card">
+                    <div class="team-img-wrapper placeholder-wrapper">
+                        <div class="avatar-icon"><i class="fa-solid fa-user"></i></div>
+                        <span class="placeholder-name-overlay">Manasvi Sawant</span>
+                    </div>
+                    <div class="team-info">
+                        <h4 class="team-name">Manasvi Sawant</h4>
+                        <span class="team-role">Club Co-ordinator</span>
+                    </div>
+                </div>
+                <!-- 16. Vinayak Bhandari -->
+                <div class="team-card">
+                    <div class="team-img-wrapper">
+                        <img src="post club cordinator.jpg" alt="Vinayak Bhandari" class="team-img" loading="lazy">
+                    </div>
+                    <div class="team-info">
+                        <h4 class="team-name">Vinayak Bhandari</h4>
+                        <span class="team-role">Past Club Co-ordinator</span>
+                    </div>
+                </div>
+                <!-- 17. Vansh Pal -->
+                <div class="team-card">
+                    <div class="team-img-wrapper placeholder-wrapper">
+                        <div class="avatar-icon"><i class="fa-solid fa-user"></i></div>
+                        <span class="placeholder-name-overlay">Vansh Pal</span>
+                    </div>
+                    <div class="team-info">
+                        <h4 class="team-name">Vansh Pal</h4>
+                        <span class="team-role">Club Co-ordinator</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements Section -->
     <section id="achievements" class="achievements-section dark-section">
         <div class="container">
             <div class="section-header text-center">
@@ -215,31 +511,31 @@
 
             <div class="achievements-grid">
                 <!-- Achievement Photo 1 -->
-                <div class="achievement-photo-card">
+                <div class="achievement-photo-card" data-title="National Robotics Championship" data-desc="First place win in autonomous rover competition.">
                     <img src="WhatsApp Image 2026-07-15 at 14.51.18.jpeg" alt="RoboClub achievement moment" loading="lazy" decoding="async">
                     <div class="achievement-photo-overlay">
-                        <span class="achievement-photo-label">Achievement</span>
+                        <span class="achievement-photo-label"><i class="fa-solid fa-trophy"></i> National Victory</span>
                     </div>
                 </div>
                 <!-- Achievement Photo 2 -->
-                <div class="achievement-photo-card">
+                <div class="achievement-photo-card" data-title="Excellence Award Ceremony" data-desc="Honored with the best technical student organization trophy.">
                     <img src="WhatsApp Image 2026-07-15 at 15.00.05.jpeg" alt="RoboClub award ceremony" loading="lazy" decoding="async">
                     <div class="achievement-photo-overlay">
-                        <span class="achievement-photo-label">Award</span>
+                        <span class="achievement-photo-label"><i class="fa-solid fa-award"></i> Best Club Award</span>
                     </div>
                 </div>
-                <!-- Achievement Photo 3 — Independence -->
-                <div class="achievement-photo-card">
+                <!-- Achievement Photo 3 -->
+                <div class="achievement-photo-card" data-title="Independence Day Showcase" data-desc="Displaying autonomous bot solutions to college leadership.">
                     <img src="independence.jpeg" alt="RoboClub Independence Day event" loading="lazy" decoding="async">
                     <div class="achievement-photo-overlay">
-                        <span class="achievement-photo-label">Independence Day</span>
+                        <span class="achievement-photo-label"><i class="fa-solid fa-flag"></i> Independence Showcase</span>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Gallery Section (Dark Section) -->
+    <!-- Gallery Section -->
     <section id="gallery" class="gallery-section dark-section">
         <div class="container">
             <div class="section-header text-center">
@@ -249,8 +545,7 @@
             </div>
 
             <div class="gallery-grid">
-                <!-- Gallery Item 1 — 15th August Celebration -->
-                <div class="gallery-item">
+                <div class="gallery-item" data-title="Independence Day Celebration" data-desc="Annual flag hoisting and robotics demo event.">
                     <img src="15th aug.jpg" alt="RoboClub Independence Day celebration" loading="lazy" decoding="async">
                     <div class="gallery-overlay">
                         <div class="gallery-info">
@@ -259,8 +554,7 @@
                         </div>
                     </div>
                 </div>
-                <!-- Gallery Item 2 — CWIT -->
-                <div class="gallery-item">
+                <div class="gallery-item" data-title="CWIT Tech Showcase" data-desc="Inter-college technical competition and exhibition.">
                     <img src="cwit.jpg" alt="RoboClub at CWIT event" loading="lazy" decoding="async">
                     <div class="gallery-overlay">
                         <div class="gallery-info">
@@ -269,8 +563,7 @@
                         </div>
                     </div>
                 </div>
-                <!-- Gallery Item 3 — Gallery Image -->
-                <div class="gallery-item">
+                <div class="gallery-item" data-title="Team in Action" data-desc="Students tuning PID control motors in lab session.">
                     <img src="gallery i,g.jpg" alt="RoboClub members in action" loading="lazy" decoding="async">
                     <div class="gallery-overlay">
                         <div class="gallery-info">
@@ -279,8 +572,7 @@
                         </div>
                     </div>
                 </div>
-                <!-- Gallery Item 4 — Gallery Image 2 -->
-                <div class="gallery-item">
+                <div class="gallery-item" data-title="Project Build Session" data-desc="Prototyping custom PCBs and 3D printing chassis.">
                     <img src="gallery img 2.jpg" alt="RoboClub project build session" loading="lazy" decoding="async">
                     <div class="gallery-overlay">
                         <div class="gallery-info">
@@ -289,8 +581,7 @@
                         </div>
                     </div>
                 </div>
-                <!-- Gallery Item 5 — Seniors -->
-                <div class="gallery-item">
+                <div class="gallery-item" data-title="Senior Members Mentorship" data-desc="Senior members training upcoming roboticists.">
                     <img src="seniors.jpg" alt="RoboClub senior members" loading="lazy" decoding="async">
                     <div class="gallery-overlay">
                         <div class="gallery-info">
@@ -303,48 +594,25 @@
         </div>
     </section>
 
-    <!-- About Section (Light Section) -->
+    <!-- About Section (Cleaned History Text) -->
     <section id="about" class="about-section dark-section">
         <div class="container">
-            <div class="about-layout">
-                <div class="about-left">
-                    <span class="section-eyebrow">Who We Are</span>
-                    <h2 class="section-title text-white">About RoboClub</h2>
-                    <div class="section-divider align-left"></div>
-                    <p class="about-lead">
-                        Founded with a passion for hardware, code, and control engineering, RoboClub serves as an innovation incubator for student roboticists, programmers, and designers.
-                    </p>
-                    <p class="about-text">
-                        We push the boundaries of autonomous systems, embedded electronics, and mechanical design. By providing access to state-of-the-art labs, high-quality components, and peer mentorship, we empower students to turn theoretical math and physics into tangible, moving machinery. 
-                    </p>
-                </div>
-                <div class="about-right">
-                    <div class="mission-card">
-                        <h3 class="mission-title">Our Mission</h3>
-                        <p class="mission-text">
-                            To cultivate a community of hands-on engineers who build scalable technology to solve complex real-world challenges through automation, intelligence, and collective curiosity.
-                        </p>
-                        <div class="mission-stats">
-                            <div class="stat-item">
-                                <span class="stat-num">50+</span>
-                                <span class="stat-label">Active Members</span>
-                            </div>
-                            <div class="stat-item">
-                                <span class="stat-num">12+</span>
-                                <span class="stat-label">Major Projects</span>
-                            </div>
-                            <div class="stat-item">
-                                <span class="stat-num">8</span>
-                                <span class="stat-label">National Wins</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
+            <div class="about-layout-single">
+                <span class="section-eyebrow">WHO WE ARE</span>
+                <h2 class="section-title text-white">About RoboClub</h2>
+                <div class="section-divider align-left"></div>
+                <h3 class="club-history-title">Club History</h3>
+                <p class="about-lead">
+                    RoboClub is the premier pioneer engineering club in our college, established in 2008.
+                </p>
+                <p class="about-text">
+                    We push the boundaries of autonomous systems, embedded electronics, and mechanical design. By providing access to state-of-the-art labs, high-quality components, and peer mentorship, we empower students to turn theoretical math and physics into tangible, moving machinery.
+                </p>
             </div>
         </div>
     </section>
 
-    <!-- Contact Section (Dark Section) -->
+    <!-- Contact Section -->
     <section id="contact" class="contact-section dark-section">
         <div class="container">
             <div class="contact-layout">
@@ -354,7 +622,7 @@
                     <h2 class="section-title text-white">Join the Innovation</h2>
                     <div class="section-divider bg-blue align-left"></div>
                     <p class="contact-desc">
-                        Whether you are a student looking to build cool robots, a company wishing to sponsor our next competition, or just a curious visitor, drop us a line!
+                        Whether you are a student looking to build cool robots, a sponsor wanting to support innovation, or a visitor, reach out to us!
                     </p>
                     <div class="contact-methods">
                         <div class="contact-method-item">
@@ -419,8 +687,8 @@
                         <p class="footer-text">Designing autonomous systems and empowering future engineers.</p>
                     </div>
                     <div class="footer-links">
-                        <a href="mailto:roboclub@example.com" class="footer-link"><i class="fa-solid fa-at" style="color: rgb(255, 255, 255);"></i> Email</a>
-                        <a href="https://www.instagram.com/meswcoe_roboclub?igsh=ZG1pc3Q0dHBlaDZ5" target="_blank" rel="noopener noreferrer" class="footer-link"><i class="fa-brands fa-instagram" style="color: rgb(255, 255, 255);"></i> Instagram</a>
+                        <a href="mailto:roboclub@example.com" class="footer-link"><i class="fa-solid fa-at"></i> Email</a>
+                        <a href="https://www.instagram.com/meswcoe_roboclub?igsh=ZG1pc3Q0dHBlaDZ5" target="_blank" rel="noopener noreferrer" class="footer-link"><i class="fa-brands fa-instagram"></i> Instagram</a>
                     </div>
                     <p class="footer-copy">&copy; 2026 RoboClub. Built for the future.</p>
                 </div>
@@ -429,6 +697,6 @@
     </section>
 
     <!-- JavaScript File -->
-    <script type="module" src="app.js?v=9"></script>
+    <script src="app.js?v=11"></script>
 </body>
 </html>
