@@ -16,7 +16,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&family=Fira+Code:wght@400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css?v=12">
 </head>
 <body>
     <!-- Navbar -->
@@ -195,6 +195,49 @@
             <!-- Past Events Sub-section -->
             <div class="events-subsection">
                 <h3 class="subsection-title">Past Events</h3>
+
+                <!-- Featured Flagship Event: RoboRumble 2.0 -->
+                <div class="featured-event-card">
+                    <div class="featured-event-media achievement-photo-card" data-title="RoboRumble 2.0 – Official Poster" data-desc="Flagship Workshop + Robotics Tournament by RoboClub MESWCOE (Build / Learn / Compete).">
+                        <img src="assets/images/roborumble.png" alt="RoboClub MESWCOE Presents RoboRumble 2.0" class="featured-event-poster" loading="lazy">
+                        <span class="featured-event-badge"><i class="fa-solid fa-fire"></i> Flagship Event</span>
+                    </div>
+                    <div class="featured-event-content">
+                        <div class="featured-event-meta">
+                            <span class="event-date">Flagship Robotics Fest</span>
+                            <span class="event-motto-tag">Build &bull; Learn &bull; Compete</span>
+                        </div>
+                        <h4 class="featured-event-title">RoboRumble 2.0</h4>
+                        <p class="featured-event-lead">
+                            RoboClub MESWCOE’s premier hands-on workshop and high-intensity robotics competition. Participants learned core robotics engineering, designed and fabricated their own bots from scratch, and competed in dynamic arena challenges.
+                        </p>
+                        
+                        <div class="featured-event-tracks">
+                            <div class="event-track-pill">
+                                <i class="fa-solid fa-futbol text-cyan"></i>
+                                <div>
+                                    <strong>Soccer Bot Challenge</strong>
+                                    <span>Score goals, test agile maneuvering &amp; team strategy</span>
+                                </div>
+                            </div>
+                            <div class="event-track-pill">
+                                <i class="fa-solid fa-flag-checkered text-orange"></i>
+                                <div>
+                                    <strong>RoboRace Track</strong>
+                                    <span>High-speed control, obstacle navigation &amp; precision turns</span>
+                                </div>
+                            </div>
+                            <div class="event-track-pill">
+                                <i class="fa-solid fa-screwdriver-wrench text-purple"></i>
+                                <div>
+                                    <strong>Hands-on Workshop</strong>
+                                    <span>Chassis assembly, motor drivers, RF modules &amp; battery packs</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
                 <div class="events-grid">
                     <div class="event-card">
                         <div class="event-card-header">
@@ -771,9 +814,108 @@
             <div class="section-header text-center">
                 <span class="section-eyebrow">Wall of Fame</span>
                 <h2 class="section-title text-white">Our Achievements</h2>
-                <div class="section-divider"></div>
+                <div class="section-divider bg-cyan"></div>
             </div>
 
+            <!-- Major Tournament Spotlights -->
+            <div class="achievements-spotlight-grid">
+                <!-- Achievement 1: COEP MindSpark 2026 -->
+                <div class="achievement-spotlight-card">
+                    <div class="spotlight-badge-row">
+                        <span class="badge-award badge-silver"><i class="fa-solid fa-trophy"></i> 2nd Prize Winner</span>
+                        <span class="spotlight-date">3rd &amp; 4th October 2026</span>
+                    </div>
+                    <div class="spotlight-header">
+                        <h3 class="spotlight-title">COEP MindSpark '26 Competition</h3>
+                        <span class="spotlight-venue"><i class="fa-solid fa-location-dot"></i> COEP Technological University, Pune</span>
+                    </div>
+                    <div class="spotlight-body">
+                        <div class="spotlight-key-project">
+                            <span class="project-pill"><i class="fa-solid fa-robot"></i> Featured Project: "Pluto" – Autonomous Robotic Dog</span>
+                            <p class="spotlight-desc">
+                                RoboClub presented <strong>“Pluto,”</strong> an advanced autonomous robotic dog in the <strong>Virtual Robotics</strong> competition. The project demonstrated the team’s ability to unite kinematics, robotics, programming, and innovative autonomous control in a virtual simulation environment, earning <strong>2nd Prize</strong> among competitive state universities.
+                            </p>
+                        </div>
+                        <p class="spotlight-subtext">
+                            <strong>Robitica Multi-Event:</strong> The team also fielded competition-grade robots across Robo Race, Robo Soccer, Robo Wrestling, Search &amp; Destroy, and Robo Falconry.
+                        </p>
+                        <blockquote class="spotlight-quote">
+                            “Engineering the challenge, mastering the control, and turning robotics into achievement.”
+                        </blockquote>
+                    </div>
+                    <div class="spotlight-thumbnails">
+                        <div class="spotlight-thumb-wrap achievement-photo-card" data-title="COEP MindSpark '26 – 2nd Prize Certificate &amp; Trophy" data-desc="Awarded 2nd Prize in Virtual Robotics with autonomous dog 'Pluto' at COEP Tech University.">
+                            <img src="assets/images/mindspark_img_3.jpeg" alt="COEP MindSpark 2nd Prize Trophy and Certificate" loading="lazy">
+                            <div class="achievement-photo-overlay">
+                                <span class="achievement-photo-label"><i class="fa-solid fa-magnifying-glass-plus"></i> View Certificate</span>
+                            </div>
+                        </div>
+                        <div class="spotlight-thumb-wrap achievement-photo-card" data-title="Autonomous Robotic Dog 'Pluto' Stage Presentation" data-desc="Live presentation of autonomous quadruped robot dog 'Pluto' in Virtual Robotics at MindSpark '26.">
+                            <img src="assets/images/mindspark_img_5.jpeg" alt="Pluto Autonomous Robotic Dog Demo" loading="lazy">
+                            <div class="achievement-photo-overlay">
+                                <span class="achievement-photo-label"><i class="fa-solid fa-magnifying-glass-plus"></i> 'Pluto' Demo</span>
+                            </div>
+                        </div>
+                        <div class="spotlight-thumb-wrap achievement-photo-card" data-title="RoboClub Delegation at COEP MindSpark '26" data-desc="Team celebration at COEP Technological University, Pune.">
+                            <img src="assets/images/mindspark_img_6.jpeg" alt="RoboClub MindSpark Team Celebration" loading="lazy">
+                            <div class="achievement-photo-overlay">
+                                <span class="achievement-photo-label"><i class="fa-solid fa-magnifying-glass-plus"></i> Team Celebration</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Achievement 2: AISSMS Engineering Today 2026 -->
+                <div class="achievement-spotlight-card">
+                    <div class="spotlight-badge-row">
+                        <span class="badge-award badge-bronze"><i class="fa-solid fa-medal"></i> Semi-Finalists</span>
+                        <span class="spotlight-date">29th &amp; 30th September 2026</span>
+                    </div>
+                    <div class="spotlight-header">
+                        <h3 class="spotlight-title">AISSMS Engineering Today 2026</h3>
+                        <span class="spotlight-venue"><i class="fa-solid fa-location-dot"></i> AISSMS College of Engineering, Pune</span>
+                    </div>
+                    <div class="spotlight-body">
+                        <div class="spotlight-key-project">
+                            <span class="project-pill"><i class="fa-solid fa-microchip"></i> Triple Arena: Robo Soccer, Robo Race &amp; Robo Sumo</span>
+                            <p class="spotlight-desc">
+                                All participating combat and racing robots were <strong>designed and built from scratch</strong> by RoboClub engineers, incorporating high-torque DC geared motors, motor drivers, microcontrollers, custom Li-ion battery packs, reinforced chassis assemblies, and wireless RF control modules.
+                            </p>
+                        </div>
+                        <p class="spotlight-subtext">
+                            Through precise wireless control, high-speed agility, and real-time tactical decisions under tournament pressure, the team advanced to the <strong>Semi-Finals</strong> across all participated events.
+                        </p>
+                        <blockquote class="spotlight-quote">
+                            “Built from scratch, controlled with precision, and driven by teamwork.”
+                        </blockquote>
+                    </div>
+                    <div class="spotlight-thumbnails">
+                        <div class="spotlight-thumb-wrap achievement-photo-card" data-title="AISSMS Engineering Today – Combat &amp; Soccer Arena" data-desc="Robo Soccer and Robo Race bots in real-time match action.">
+                            <img src="assets/images/aissms_img_3.jpeg" alt="AISSMS Arena Combat and Soccer Bots" loading="lazy">
+                            <div class="achievement-photo-overlay">
+                                <span class="achievement-photo-label"><i class="fa-solid fa-magnifying-glass-plus"></i> Arena Action</span>
+                            </div>
+                        </div>
+                        <div class="spotlight-thumb-wrap achievement-photo-card" data-title="AISSMS Team Fabrication &amp; Testing" data-desc="Hands-on robot calibration, motor driver tuning and wireless testing.">
+                            <img src="assets/images/aissms_img_5.jpeg" alt="RoboClub Bot Testing at AISSMS" loading="lazy">
+                            <div class="achievement-photo-overlay">
+                                <span class="achievement-photo-label"><i class="fa-solid fa-magnifying-glass-plus"></i> Hardware Testing</span>
+                            </div>
+                        </div>
+                        <div class="spotlight-thumb-wrap achievement-photo-card" data-title="RoboClub Delegation at AISSMS Pune" data-desc="MESWCOE RoboClub delegation at AISSMS College of Engineering.">
+                            <img src="assets/images/aissms_img_6.jpeg" alt="AISSMS Engineering Today Team Delegation" loading="lazy">
+                            <div class="achievement-photo-overlay">
+                                <span class="achievement-photo-label"><i class="fa-solid fa-magnifying-glass-plus"></i> Delegation</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Hall of Trophies & Milestones Photo Grid -->
+            <div class="achievements-gallery-header">
+                <h4 class="subsection-title">Hall of Trophies &amp; Milestones</h4>
+            </div>
             <div class="achievements-grid">
                 <!-- Achievement Photo 1 -->
                 <div class="achievement-photo-card" data-title="National Robotics Championship" data-desc="First place win in autonomous rover competition.">
@@ -962,7 +1104,7 @@
     </section>
 
     <!-- JavaScript File -->
-    <script src="app.js?v=11"></script>
+    <script src="app.js?v=12"></script>
 
     <!-- Vercel Web Analytics -->
     <script>
