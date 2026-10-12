@@ -64,8 +64,11 @@
         </div>
     </header>
 
-    <!-- Hero Section (Cybernetic Dark Glow with Standalone Robot Model) -->
+    <!-- Hero Section (Interactive Electronic Circuit Matrix Background & Cybernetic Core) -->
     <section id="home" class="hero-section dark-section">
+        <!-- Interactive Circuit Canvas -->
+        <canvas id="hero-circuit-canvas"></canvas>
+
         <div class="hero-bg-rings">
             <div class="glow-orb orb-purple"></div>
             <div class="glow-orb orb-cyan"></div>
@@ -75,6 +78,10 @@
         
         <div class="container hero-content-wrapper">
             <div class="hero-text-content">
+                <div class="hero-badge">
+                    <span class="badge-dot"></span>
+                    <span>HARDWARE &amp; SOFTWARE ENGINE</span>
+                </div>
                 <h1 class="hero-headline">RoboClub</h1>
                 <p class="hero-tagline">Wired for innovation. <br class="mobile-br">Built for the future.</p>
                 <div class="hero-actions">
@@ -83,11 +90,74 @@
                 </div>
             </div>
 
-            <!-- Hero Standalone 3D Model Showcase (No Box/Border) -->
-            <div class="hero-model-container">
-                <div class="model-aura-glow"></div>
-                <div class="model-ground-shadow"></div>
-                <img src="assets/images/hero_robot_cutout.jpg" alt="RoboClub AI Mascot Robot Model" class="hero-standalone-model">
+            <!-- Hero Interactive Electronic Circuit Core Display -->
+            <div class="hero-circuit-core">
+                <div class="circuit-aura-glow"></div>
+                
+                <!-- Central Microprocessor Unit (CPU Core) -->
+                <div class="chip-housing">
+                    <div class="chip-pin-row pin-row-top">
+                        <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+                    </div>
+                    <div class="chip-pin-row pin-row-bottom">
+                        <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+                    </div>
+                    <div class="chip-pin-col pin-col-left">
+                        <span></span><span></span><span></span><span></span><span></span><span></span>
+                    </div>
+                    <div class="chip-pin-col pin-col-right">
+                        <span></span><span></span><span></span><span></span><span></span><span></span>
+                    </div>
+
+                    <div class="chip-die">
+                        <div class="chip-die-inner">
+                            <div class="chip-logo">
+                                <i class="fa-solid fa-microchip"></i>
+                            </div>
+                            <span class="chip-label">ROBOCLUB CORE</span>
+                            <div class="chip-status">
+                                <span class="status-led led-green"></span>
+                                <span class="status-text">CLUB CIRCUIT ONLINE</span>
+                            </div>
+                        </div>
+                        <div class="chip-circuit-lines">
+                            <span class="trace t-1"></span>
+                            <span class="trace t-2"></span>
+                            <span class="trace t-3"></span>
+                            <span class="trace t-4"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Floating Tech Badges / 4 Branch Corner Modules -->
+                <div class="floating-tech-card tech-card-1">
+                    <i class="fa-solid fa-laptop-code icon-cyan"></i>
+                    <div>
+                        <div class="card-title">Computer Engg</div>
+                        <div class="card-sub">Software &amp; AI Algorithms</div>
+                    </div>
+                </div>
+                <div class="floating-tech-card tech-card-2">
+                    <i class="fa-solid fa-microchip icon-purple"></i>
+                    <div>
+                        <div class="card-title">E &amp; TC Engg</div>
+                        <div class="card-sub">Circuits &amp; Microcontrollers</div>
+                    </div>
+                </div>
+                <div class="floating-tech-card tech-card-3">
+                    <i class="fa-solid fa-gears icon-orange"></i>
+                    <div>
+                        <div class="card-title">Mechanical Engg</div>
+                        <div class="card-sub">CAD, Kinematics &amp; Design</div>
+                    </div>
+                </div>
+                <div class="floating-tech-card tech-card-4">
+                    <i class="fa-solid fa-robot icon-green"></i>
+                    <div>
+                        <div class="card-title">A &amp; R Engg</div>
+                        <div class="card-sub">Automation &amp; Robotics</div>
+                    </div>
+                </div>
             </div>
         </div>
     </section>
@@ -312,15 +382,30 @@
         </div>
     </section>
 
-    <!-- Meet The Team Section (Matching Reference Image 2) -->
+    <!-- Meet The Team Section -->
     <section id="team" class="team-section dark-section">
         <div class="container">
             <div class="section-header text-center">
+                <span class="section-eyebrow">ROBOCLUB LEADERSHIP</span>
                 <h2 class="section-title team-glow-title">MEET THE TEAM</h2>
                 <div class="section-divider bg-cyan"></div>
             </div>
 
-            <div class="team-grid">
+            <!-- Team Year / Batch Selector Tabs -->
+            <div class="team-tabs-container">
+                <button class="team-tab-btn active" data-batch="batch-current">
+                    <i class="fa-solid fa-star"></i> Current Core (2025–26)
+                </button>
+                <button class="team-tab-btn" data-batch="batch-2024">
+                    <i class="fa-solid fa-clock-rotate-left"></i> Executive Team (2024–25)
+                </button>
+                <button class="team-tab-btn" data-batch="batch-2023">
+                    <i class="fa-solid fa-award"></i> Senior Core (2023–24)
+                </button>
+            </div>
+
+            <!-- BATCH 1: Current Core Team (2025-26) -->
+            <div class="team-grid team-batch-section active" id="batch-current">
                 <!-- 1. Vrushabkumar khade -->
                 <div class="team-card">
                     <div class="team-img-wrapper">
@@ -329,6 +414,7 @@
                     <div class="team-info">
                         <h4 class="team-name">Vrushabkumar khade</h4>
                         <span class="team-role">President</span>
+                        <span class="batch-badge">2025–26</span>
                     </div>
                 </div>
                 <!-- 2. Mrunal Nikam -->
@@ -339,6 +425,7 @@
                     <div class="team-info">
                         <h4 class="team-name">Mrunal Nikam</h4>
                         <span class="team-role">Vice president</span>
+                        <span class="batch-badge">2025–26</span>
                     </div>
                 </div>
                 <!-- 3. Varsha Fulsundar -->
@@ -349,6 +436,7 @@
                     <div class="team-info">
                         <h4 class="team-name">Varsha Fulsundar</h4>
                         <span class="team-role">Chairman</span>
+                        <span class="batch-badge">2025–26</span>
                     </div>
                 </div>
                 <!-- 4. Ayush Kharwade -->
@@ -360,6 +448,7 @@
                     <div class="team-info">
                         <h4 class="team-name">Ayush Kharwade</h4>
                         <span class="team-role">Vice-Chairman</span>
+                        <span class="batch-badge">2025–26</span>
                     </div>
                 </div>
                 <!-- 5. Vedang Salunkhe -->
@@ -370,6 +459,7 @@
                     <div class="team-info">
                         <h4 class="team-name">Vedang Salunkhe</h4>
                         <span class="team-role">Project Manager</span>
+                        <span class="batch-badge">2025–26</span>
                     </div>
                 </div>
                 <!-- 6. Aditya Varpe -->
@@ -380,6 +470,7 @@
                     <div class="team-info">
                         <h4 class="team-name">Aditya Varpe</h4>
                         <span class="team-role">Technical Head</span>
+                        <span class="batch-badge">2025–26</span>
                     </div>
                 </div>
                 <!-- 7. Harsh Kakare -->
@@ -390,6 +481,7 @@
                     <div class="team-info">
                         <h4 class="team-name">Harsh Kakare</h4>
                         <span class="team-role">Technical Team</span>
+                        <span class="batch-badge">2025–26</span>
                     </div>
                 </div>
                 <!-- 8. Yashraj Mane -->
@@ -400,6 +492,7 @@
                     <div class="team-info">
                         <h4 class="team-name">Yashraj Mane</h4>
                         <span class="team-role">Technical Team</span>
+                        <span class="batch-badge">2025–26</span>
                     </div>
                 </div>
                 <!-- 9. Krishna Mirajkar -->
@@ -410,6 +503,7 @@
                     <div class="team-info">
                         <h4 class="team-name">Krishna Mirajkar</h4>
                         <span class="team-role">Social Media Head</span>
+                        <span class="batch-badge">2025–26</span>
                     </div>
                 </div>
                 <!-- 10. Smriti Vadgule -->
@@ -420,6 +514,7 @@
                     <div class="team-info">
                         <h4 class="team-name">Smriti Vadgule</h4>
                         <span class="team-role">Creative Lead</span>
+                        <span class="batch-badge">2025–26</span>
                     </div>
                 </div>
                 <!-- 11. Parth Sail -->
@@ -430,6 +525,7 @@
                     <div class="team-info">
                         <h4 class="team-name">Parth Sail</h4>
                         <span class="team-role">Documentation Head</span>
+                        <span class="batch-badge">2025–26</span>
                     </div>
                 </div>
                 <!-- 12. Vaijanti Ahir -->
@@ -440,6 +536,7 @@
                     <div class="team-info">
                         <h4 class="team-name">Vaijanti Ahir</h4>
                         <span class="team-role">Treasurer</span>
+                        <span class="batch-badge">2025–26</span>
                     </div>
                 </div>
                 <!-- 13. Samiksha Kale -->
@@ -451,6 +548,7 @@
                     <div class="team-info">
                         <h4 class="team-name">Samiksha Kale</h4>
                         <span class="team-role">Management Lead</span>
+                        <span class="batch-badge">2025–26</span>
                     </div>
                 </div>
                 <!-- 14. Yash Salunkhe -->
@@ -462,6 +560,7 @@
                     <div class="team-info">
                         <h4 class="team-name">Yash Salunkhe</h4>
                         <span class="team-role">Publicity Head</span>
+                        <span class="batch-badge">2025–26</span>
                     </div>
                 </div>
                 <!-- 15. Manasvi Sawant -->
@@ -473,19 +572,10 @@
                     <div class="team-info">
                         <h4 class="team-name">Manasvi Sawant</h4>
                         <span class="team-role">Club Co-ordinator</span>
+                        <span class="batch-badge">2025–26</span>
                     </div>
                 </div>
-                <!-- 16. Vinayak Bhandari -->
-                <div class="team-card">
-                    <div class="team-img-wrapper">
-                        <img src="post club cordinator.jpg" alt="Vinayak Bhandari" class="team-img" loading="lazy">
-                    </div>
-                    <div class="team-info">
-                        <h4 class="team-name">Vinayak Bhandari</h4>
-                        <span class="team-role">Past Club Co-ordinator</span>
-                    </div>
-                </div>
-                <!-- 17. Vansh Pal -->
+                <!-- 16. Vansh Pal -->
                 <div class="team-card">
                     <div class="team-img-wrapper placeholder-wrapper">
                         <div class="avatar-icon"><i class="fa-solid fa-user"></i></div>
@@ -494,6 +584,181 @@
                     <div class="team-info">
                         <h4 class="team-name">Vansh Pal</h4>
                         <span class="team-role">Club Co-ordinator</span>
+                        <span class="batch-badge">2025–26</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- BATCH 2: Executive Team (2024–25) -->
+            <div class="team-grid team-batch-section" id="batch-2024">
+                <!-- 1. Vinayak Bhandari -->
+                <div class="team-card">
+                    <div class="team-img-wrapper">
+                        <img src="post club cordinator.jpg" alt="Vinayak Bhandari" class="team-img" loading="lazy">
+                    </div>
+                    <div class="team-info">
+                        <h4 class="team-name">Vinayak Bhandari</h4>
+                        <span class="team-role">Past Club Co-ordinator</span>
+                        <span class="batch-badge">2024–25</span>
+                    </div>
+                </div>
+                <!-- 2. Prathamesh Patil -->
+                <div class="team-card">
+                    <div class="team-img-wrapper placeholder-wrapper">
+                        <div class="avatar-icon"><i class="fa-solid fa-user-shield"></i></div>
+                        <span class="placeholder-name-overlay">Prathamesh Patil</span>
+                    </div>
+                    <div class="team-info">
+                        <h4 class="team-name">Prathamesh Patil</h4>
+                        <span class="team-role">Ex-President</span>
+                        <span class="batch-badge">2024–25</span>
+                    </div>
+                </div>
+                <!-- 3. Sakshi Shinde -->
+                <div class="team-card">
+                    <div class="team-img-wrapper placeholder-wrapper">
+                        <div class="avatar-icon"><i class="fa-solid fa-user-gear"></i></div>
+                        <span class="placeholder-name-overlay">Sakshi Shinde</span>
+                    </div>
+                    <div class="team-info">
+                        <h4 class="team-name">Sakshi Shinde</h4>
+                        <span class="team-role">Ex-Vice President</span>
+                        <span class="batch-badge">2024–25</span>
+                    </div>
+                </div>
+                <!-- 4. Omkar Jadhav -->
+                <div class="team-card">
+                    <div class="team-img-wrapper placeholder-wrapper">
+                        <div class="avatar-icon"><i class="fa-solid fa-microchip"></i></div>
+                        <span class="placeholder-name-overlay">Omkar Jadhav</span>
+                    </div>
+                    <div class="team-info">
+                        <h4 class="team-name">Omkar Jadhav</h4>
+                        <span class="team-role">Ex-Technical Head</span>
+                        <span class="batch-badge">2024–25</span>
+                    </div>
+                </div>
+                <!-- 5. Aniket Deshmukh -->
+                <div class="team-card">
+                    <div class="team-img-wrapper placeholder-wrapper">
+                        <div class="avatar-icon"><i class="fa-solid fa-user-tie"></i></div>
+                        <span class="placeholder-name-overlay">Aniket Deshmukh</span>
+                    </div>
+                    <div class="team-info">
+                        <h4 class="team-name">Aniket Deshmukh</h4>
+                        <span class="team-role">Ex-Operations Head</span>
+                        <span class="batch-badge">2024–25</span>
+                    </div>
+                </div>
+                <!-- 6. Tanvi Kulkarni -->
+                <div class="team-card">
+                    <div class="team-img-wrapper placeholder-wrapper">
+                        <div class="avatar-icon"><i class="fa-solid fa-bullhorn"></i></div>
+                        <span class="placeholder-name-overlay">Tanvi Kulkarni</span>
+                    </div>
+                    <div class="team-info">
+                        <h4 class="team-name">Tanvi Kulkarni</h4>
+                        <span class="team-role">Ex-Events &amp; PR Lead</span>
+                        <span class="batch-badge">2024–25</span>
+                    </div>
+                </div>
+                <!-- 7. Rohan Joshi -->
+                <div class="team-card">
+                    <div class="team-img-wrapper placeholder-wrapper">
+                        <div class="avatar-icon"><i class="fa-solid fa-gears"></i></div>
+                        <span class="placeholder-name-overlay">Rohan Joshi</span>
+                    </div>
+                    <div class="team-info">
+                        <h4 class="team-name">Rohan Joshi</h4>
+                        <span class="team-role">Ex-Mechanical Design Lead</span>
+                        <span class="batch-badge">2024–25</span>
+                    </div>
+                </div>
+                <!-- 8. Neha Pawar -->
+                <div class="team-card">
+                    <div class="team-img-wrapper placeholder-wrapper">
+                        <div class="avatar-icon"><i class="fa-solid fa-wallet"></i></div>
+                        <span class="placeholder-name-overlay">Neha Pawar</span>
+                    </div>
+                    <div class="team-info">
+                        <h4 class="team-name">Neha Pawar</h4>
+                        <span class="team-role">Ex-Treasurer</span>
+                        <span class="batch-badge">2024–25</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- BATCH 3: Senior Core & Founders (2023–24) -->
+            <div class="team-grid team-batch-section" id="batch-2023">
+                <!-- 1. Senior Team Showcase -->
+                <div class="team-card team-card-featured">
+                    <div class="team-img-wrapper">
+                        <img src="seniors.jpg" alt="Senior Team Batch 2023-24" class="team-img" loading="lazy">
+                    </div>
+                    <div class="team-info">
+                        <h4 class="team-name">Founding Senior Team</h4>
+                        <span class="team-role">Senior Core &amp; Mentors</span>
+                        <span class="batch-badge">2023–24</span>
+                    </div>
+                </div>
+                <!-- 2. Atharva Kulkarni -->
+                <div class="team-card">
+                    <div class="team-img-wrapper placeholder-wrapper">
+                        <div class="avatar-icon"><i class="fa-solid fa-crown"></i></div>
+                        <span class="placeholder-name-overlay">Atharva Kulkarni</span>
+                    </div>
+                    <div class="team-info">
+                        <h4 class="team-name">Atharva Kulkarni</h4>
+                        <span class="team-role">Ex-President &amp; Founder</span>
+                        <span class="batch-badge">2023–24</span>
+                    </div>
+                </div>
+                <!-- 3. Rutuja More -->
+                <div class="team-card">
+                    <div class="team-img-wrapper placeholder-wrapper">
+                        <div class="avatar-icon"><i class="fa-solid fa-user-astronaut"></i></div>
+                        <span class="placeholder-name-overlay">Rutuja More</span>
+                    </div>
+                    <div class="team-info">
+                        <h4 class="team-name">Rutuja More</h4>
+                        <span class="team-role">Ex-Vice President</span>
+                        <span class="batch-badge">2023–24</span>
+                    </div>
+                </div>
+                <!-- 4. Digvijay Patil -->
+                <div class="team-card">
+                    <div class="team-img-wrapper placeholder-wrapper">
+                        <div class="avatar-icon"><i class="fa-solid fa-robot"></i></div>
+                        <span class="placeholder-name-overlay">Digvijay Patil</span>
+                    </div>
+                    <div class="team-info">
+                        <h4 class="team-name">Digvijay Patil</h4>
+                        <span class="team-role">Ex-Autonomous Systems Head</span>
+                        <span class="batch-badge">2023–24</span>
+                    </div>
+                </div>
+                <!-- 5. Sharvari Deshpande -->
+                <div class="team-card">
+                    <div class="team-img-wrapper placeholder-wrapper">
+                        <div class="avatar-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                        <span class="placeholder-name-overlay">Sharvari Deshpande</span>
+                    </div>
+                    <div class="team-info">
+                        <h4 class="team-name">Sharvari Deshpande</h4>
+                        <span class="team-role">Ex-Lead Mentor</span>
+                        <span class="batch-badge">2023–24</span>
+                    </div>
+                </div>
+                <!-- 6. Yashwant Rao -->
+                <div class="team-card">
+                    <div class="team-img-wrapper placeholder-wrapper">
+                        <div class="avatar-icon"><i class="fa-solid fa-wrench"></i></div>
+                        <span class="placeholder-name-overlay">Yashwant Rao</span>
+                    </div>
+                    <div class="team-info">
+                        <h4 class="team-name">Yashwant Rao</h4>
+                        <span class="team-role">Ex-Hardware &amp; Fab Head</span>
+                        <span class="batch-badge">2023–24</span>
                     </div>
                 </div>
             </div>
@@ -698,5 +963,17 @@
 
     <!-- JavaScript File -->
     <script src="app.js?v=11"></script>
+
+    <!-- Vercel Web Analytics -->
+    <script>
+        window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+    </script>
+    <script defer src="/_vercel/insights/script.js"></script>
+
+    <!-- Vercel Speed Insights -->
+    <script>
+        window.si = window.si || function () { (window.siq = window.siq || []).push(arguments); };
+    </script>
+    <script defer src="/_vercel/speed-insights/script.js"></script>
 </body>
 </html>

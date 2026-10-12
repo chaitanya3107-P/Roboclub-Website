@@ -85,6 +85,27 @@ document.addEventListener('DOMContentLoaded', () => {
 
     sections.forEach(section => sectionObserver.observe(section));
 
+    // --- 2b. Team Year / Batch Tab Switcher ---
+    const teamTabBtns = document.querySelectorAll('.team-tab-btn');
+    const teamBatchSections = document.querySelectorAll('.team-batch-section');
+
+    teamTabBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+            const targetBatchId = btn.getAttribute('data-batch');
+            
+            teamTabBtns.forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+
+            teamBatchSections.forEach(section => {
+                if (section.id === targetBatchId) {
+                    section.classList.add('active');
+                } else {
+                    section.classList.remove('active');
+                }
+            });
+        });
+    });
+
     // --- 3. Contact Form Validation & Submission ---
     const contactForm = document.getElementById('club-contact-form');
     const nameInput = document.getElementById('form-name');
@@ -293,13 +314,232 @@ document.addEventListener('DOMContentLoaded', () => {
         else if (e.key === '-') setZoom(currentZoom - 0.3);
     });
 
-    // --- 5. Mouse Parallax Glow Effect for Hero Standalone Model ---
-    const heroModel = document.querySelector('.hero-standalone-model');
-    if (heroModel && window.innerWidth > 768) {
-        window.addEventListener('mousemove', (e) => {
-            const x = (e.clientX / window.innerWidth - 0.5) * 12;
-            const y = (e.clientY / window.innerHeight - 0.5) * 12;
-            heroModel.style.transform = `translateY(-6px) rotateY(${x}deg) rotateX(${-y}deg)`;
+    // --- 5. Interactive Electronic Circuit Canvas Engine ---
+    const circuitCanvas = document.getElementById('hero-circuit-canvas');
+    const heroSection = document.getElementById('home');
+
+    if (circuitCanvas && heroSection) {
+        const ctx = circuitCanvas.getContext('2d');
+        let width, height;
+        let dpr = window.devicePixelRatio || 1;
+
+        let mouse = { x: -1000, y: -1000, active: false };
+        let traces = [];
+        let pulses = [];
+        let nodes = [];
+        let animFrameId = null;
+
+        // Resize Canvas
+        const resizeCanvas = () => {
+            const rect = heroSection.getBoundingClientRect();
+            width = rect.width;
+            height = rect.height;
+            dpr = window.devicePixelRatio || 1;
+
+            circuitCanvas.width = width * dpr;
+            circuitCanvas.height = height * dpr;
+            ctx.scale(dpr, dpr);
+
+            initCircuitNetwork();
+        };
+
+        // Generate PCB Grid Traces & Via Nodes
+        const initCircuitNetwork = () => {
+            traces = [];
+            pulses = [];
+            nodes = [];
+
+            const gridStep = 45;
+            const cols = Math.ceil(width / gridStep);
+            const rows = Math.ceil(height / gridStep);
+
+            // Generate distinct PCB trace paths across the background
+            const traceCount = Math.min(55, Math.floor((width * height) / 22000));
+
+            for (let i = 0; i < traceCount; i++) {
+                let gx = Math.floor(Math.random() * (cols - 4)) + 2;
+                let gy = Math.floor(Math.random() * (rows - 4)) + 2;
+
+                let x = gx * gridStep;
+                let y = gy * gridStep;
+
+                let path = [{ x, y }];
+                let segments = Math.floor(Math.random() * 4) + 3;
+                let currentDir = Math.floor(Math.random() * 4); // 0: right, 1: down, 2: left, 3: up
+
+                for (let s = 0; s < segments; s++) {
+                    const length = (Math.floor(Math.random() * 4) + 2) * gridStep;
+                    
+                    if (Math.random() > 0.5) {
+                        const diagOffset = gridStep * 1.5;
+                        if (currentDir === 0) { x += length; y += (Math.random() > 0.5 ? diagOffset : -diagOffset); }
+                        else if (currentDir === 1) { y += length; x += (Math.random() > 0.5 ? diagOffset : -diagOffset); }
+                        else if (currentDir === 2) { x -= length; y += (Math.random() > 0.5 ? diagOffset : -diagOffset); }
+                        else { y -= length; x += (Math.random() > 0.5 ? diagOffset : -diagOffset); }
+                    } else {
+                        if (currentDir === 0) x += length;
+                        else if (currentDir === 1) y += length;
+                        else if (currentDir === 2) x -= length;
+                        else y -= length;
+                    }
+
+                    x = Math.max(20, Math.min(width - 20, x));
+                    y = Math.max(20, Math.min(height - 20, y));
+
+                    path.push({ x, y });
+                    currentDir = (currentDir + (Math.random() > 0.5 ? 1 : 3)) % 4;
+                }
+
+                const color = i % 3 === 0 ? '#06B6D4' : (i % 3 === 1 ? '#8B5CF6' : '#10B981');
+                traces.push({ path, color, width: Math.random() > 0.7 ? 2 : 1.2 });
+
+                // Add Via Node at trace terminals
+                nodes.push({ x: path[0].x, y: path[0].y, radius: 3.5, color });
+                nodes.push({ x: path[path.length - 1].x, y: path[path.length - 1].y, radius: 3.5, color });
+            }
+
+            // Spawn initial electrical energy pulses
+            for (let i = 0; i < 24; i++) {
+                spawnPulse();
+            }
+        };
+
+        const spawnPulse = () => {
+            if (traces.length === 0) return;
+            const trace = traces[Math.floor(Math.random() * traces.length)];
+            pulses.push({
+                trace,
+                segmentIndex: 0,
+                progress: 0,
+                speed: 0.012 + Math.random() * 0.018,
+                size: 3 + Math.random() * 3,
+                color: trace.color
+            });
+        };
+
+        // Mouse Tracking
+        heroSection.addEventListener('mousemove', (e) => {
+            const rect = heroSection.getBoundingClientRect();
+            mouse.x = e.clientX - rect.left;
+            mouse.y = e.clientY - rect.top;
+            mouse.active = true;
         }, { passive: true });
+
+        heroSection.addEventListener('mouseleave', () => {
+            mouse.active = false;
+        });
+
+        // Main Circuit Animation Loop
+        const drawCircuit = () => {
+            ctx.clearRect(0, 0, width, height);
+
+            // 1. Draw Base Subdued PCB Traces
+            traces.forEach(t => {
+                ctx.beginPath();
+                ctx.moveTo(t.path[0].x, t.path[0].y);
+                for (let i = 1; i < t.path.length; i++) {
+                    ctx.lineTo(t.path[i].x, t.path[i].y);
+                }
+                ctx.strokeStyle = t.color === '#06B6D4' ? 'rgba(6, 182, 212, 0.14)' : (t.color === '#8B5CF6' ? 'rgba(139, 92, 246, 0.14)' : 'rgba(34, 197, 94, 0.12)');
+                ctx.lineWidth = t.width;
+                ctx.stroke();
+            });
+
+            // 2. Draw Via Nodes / Solder Terminals
+            nodes.forEach(n => {
+                const distToMouse = Math.hypot(n.x - mouse.x, n.y - mouse.y);
+                const isHovered = mouse.active && distToMouse < 120;
+
+                ctx.beginPath();
+                ctx.arc(n.x, n.y, isHovered ? n.radius * 1.6 : n.radius, 0, Math.PI * 2);
+                ctx.fillStyle = isHovered ? '#ffffff' : (n.color === '#06B6D4' ? 'rgba(6, 182, 212, 0.45)' : 'rgba(139, 92, 246, 0.45)');
+                ctx.fill();
+
+                ctx.beginPath();
+                ctx.arc(n.x, n.y, isHovered ? n.radius * 2.5 : n.radius * 1.5, 0, Math.PI * 2);
+                ctx.strokeStyle = isHovered ? n.color : 'rgba(255, 255, 255, 0.18)';
+                ctx.lineWidth = 1;
+                ctx.stroke();
+
+                if (isHovered) {
+                    ctx.shadowColor = n.color;
+                    ctx.shadowBlur = 15;
+                    ctx.fillStyle = n.color;
+                    ctx.fill();
+                    ctx.shadowBlur = 0;
+                }
+            });
+
+            // 3. Update & Render Energy Pulses
+            for (let i = pulses.length - 1; i >= 0; i--) {
+                const p = pulses[i];
+                const p1 = p.trace.path[p.segmentIndex];
+                const p2 = p.trace.path[p.segmentIndex + 1];
+
+                if (!p1 || !p2) {
+                    pulses.splice(i, 1);
+                    spawnPulse();
+                    continue;
+                }
+
+                p.progress += p.speed;
+
+                if (p.progress >= 1) {
+                    p.progress = 0;
+                    p.segmentIndex++;
+                    if (p.segmentIndex >= p.trace.path.length - 1) {
+                        pulses.splice(i, 1);
+                        spawnPulse();
+                        continue;
+                    }
+                }
+
+                const currX = p1.x + (p2.x - p1.x) * p.progress;
+                const currY = p1.y + (p2.y - p1.y) * p.progress;
+
+                // Glowing Head
+                ctx.shadowColor = p.color;
+                ctx.shadowBlur = 12;
+                ctx.beginPath();
+                ctx.arc(currX, currY, p.size, 0, Math.PI * 2);
+                ctx.fillStyle = '#ffffff';
+                ctx.fill();
+                ctx.shadowBlur = 0;
+
+                // Pulse Trail Line
+                const trailX = p1.x + (p2.x - p1.x) * Math.max(0, p.progress - 0.25);
+                const trailY = p1.y + (p2.y - p1.y) * Math.max(0, p.progress - 0.25);
+
+                const grad = ctx.createLinearGradient(trailX, trailY, currX, currY);
+                grad.addColorStop(0, 'transparent');
+                grad.addColorStop(1, p.color);
+
+                ctx.beginPath();
+                ctx.moveTo(trailX, trailY);
+                ctx.lineTo(currX, currY);
+                ctx.strokeStyle = grad;
+                ctx.lineWidth = p.size * 0.8;
+                ctx.stroke();
+            }
+
+            // 4. Draw Mouse Electrical Aura
+            if (mouse.active) {
+                const mouseGrad = ctx.createRadialGradient(mouse.x, mouse.y, 0, mouse.x, mouse.y, 160);
+                mouseGrad.addColorStop(0, 'rgba(6, 182, 212, 0.16)');
+                mouseGrad.addColorStop(0.5, 'rgba(139, 92, 246, 0.08)');
+                mouseGrad.addColorStop(1, 'transparent');
+
+                ctx.fillStyle = mouseGrad;
+                ctx.beginPath();
+                ctx.arc(mouse.x, mouse.y, 160, 0, Math.PI * 2);
+                ctx.fill();
+            }
+
+            animFrameId = requestAnimationFrame(drawCircuit);
+        };
+
+        window.addEventListener('resize', resizeCanvas);
+        resizeCanvas();
+        drawCircuit();
     }
 });
